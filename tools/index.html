@@ -1,0 +1,196 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- 好厝安居 免費小工具。由 marketing/site_tools/build.py 產生，要改改那邊。 -->
+<title>給房東的免費小工具：報價單檢查、退租待辦、家具尺寸｜好厝安居</title>
+<meta name="description" content="三支打開就能用的小工具：裝修報價單少寫什麼、房客退租後先做哪一件、家具進不進得了電梯和房門。免費，不用留電話。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="好厝安居">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://kevin-need11.github.io/haojing-site/tools/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="好厝安居"><meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="給房東的免費小工具"><meta property="og:description" content="三支打開就能用的小工具：裝修報價單少寫什麼、房客退租後先做哪一件、家具進不進得了電梯和房門。免費，不用留電話。"><meta property="og:url" content="https://kevin-need11.github.io/haojing-site/tools/">
+<meta property="og:image" content="https://kevin-need11.github.io/haojing-site/reel/og_home.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- Google Analytics 4：與首頁同一串流 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QEXSG94X82"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-QEXSG94X82');</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "好厝安居首頁",
+   "item": "https://kevin-need11.github.io/haojing-site/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "免費小工具",
+   "item": "https://kevin-need11.github.io/haojing-site/tools/"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ItemList",
+ "name": "給房東的免費小工具",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "收到裝修報價單，先對這幾項",
+   "url": "https://kevin-need11.github.io/haojing-site/tools/quote-check.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "房客搬走了，先做哪一件",
+   "url": "https://kevin-need11.github.io/haojing-site/tools/moveout.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "這件家具，搬得進去嗎",
+   "url": "https://kevin-need11.github.io/haojing-site/tools/furniture.html"
+  }
+ ]
+}
+</script>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@700;900&family=Noto+Sans+TC:wght@400;500;700&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;}
+:root{--walnut:#5A3A28;--gold:#C4A24A;--cream:#F7F1E5;--ink:#3a2c22;--line:#eadfc8;--soft:#6b5d4d;--warn:#a5432a;--ask:#80610f;--good:#3f6b43;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{background:var(--cream);color:var(--ink);font-size:17px;line-height:1.75;}
+button,input{font:inherit;color:inherit;}
+a{color:var(--walnut);}
+.nav{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:12px 5vw;background:rgba(247,241,229,.97);box-shadow:0 2px 12px rgba(90,58,40,.08);}
+.logo{text-decoration:none;display:flex;align-items:center;gap:10px;}.logo svg{width:50px;height:26px;}
+.logo b{font-size:21px;font-weight:900;color:var(--walnut);letter-spacing:1px;font-family:"Noto Serif TC",serif;}
+.nav .all{color:var(--walnut);font-size:15px;font-weight:700;text-decoration:none;padding:10px 0 10px 16px;}
+.wrap{max-width:760px;margin:0 auto;padding:0 5vw;}
+.top{padding-block:40px 28px;}
+h1{font-size:clamp(31px,7.6vw,48px);font-weight:900;line-height:1.28;color:var(--walnut);font-family:"Noto Serif TC",serif;}
+h1 span,h2 span{display:inline-block;}
+.top p{margin-top:14px;color:#5a4a3a;}
+.priv{font-size:15px;color:var(--soft);}
+h2{font-size:clamp(23px,5.4vw,30px);font-weight:900;line-height:1.4;color:var(--walnut);font-family:"Noto Serif TC",serif;}
+h3{font-size:18px;line-height:1.5;color:var(--walnut);}
+.grp{padding:26px 0 8px;}
+.grp>p{color:var(--soft);font-size:15px;margin-top:2px;}
+.note{font-size:15px;color:var(--soft);}
+/* 選項 */
+.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 16px 16px;margin-top:12px;min-inline-size:0;}
+.q legend{float:left;width:100%;font-size:18px;font-weight:700;line-height:1.5;color:var(--walnut);}
+.q legend i{font-style:normal;color:#8a6a3a;margin-right:8px;}
+.q .hint{clear:both;font-size:15px;line-height:1.7;color:var(--soft);padding-top:4px;}
+.opts{clear:both;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px;padding-top:12px;}
+.opts.col{grid-auto-flow:row;}
+.opts label{position:relative;display:flex;}
+.opts input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;}
+.opts span{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:6px 4px;border:1.5px solid #cdbb98;border-radius:10px;font-size:16px;font-weight:500;line-height:1.35;background:#fff;}
+.opts.col span{justify-content:flex-start;text-align:left;padding:8px 14px;}
+.opts input:checked+span{background:var(--walnut);border-color:var(--walnut);color:#fff;font-weight:700;}
+.opts input[value="miss"]:checked+span{background:var(--warn);border-color:var(--warn);}
+.opts input[value="unsure"]:checked+span{background:var(--ask);border-color:var(--ask);}
+.opts input:focus-visible+span,button:focus-visible,a:focus-visible,.f input:focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+/* 底部進度列 */
+.go{position:sticky;bottom:0;z-index:20;margin:22px -5vw 0;padding:12px 5vw calc(12px + env(safe-area-inset-bottom));background:rgba(247,241,229,.97);border-top:1px solid #dccda9;display:flex;align-items:center;gap:14px;}
+.go .n{font-size:15px;color:var(--soft);white-space:nowrap;}
+.go .btn{flex:1;}
+.btn{display:flex;align-items:center;justify-content:center;min-height:50px;padding:10px 20px;border:0;border-radius:27px;background:var(--gold);color:#3a2810;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;text-align:center;line-height:1.4;}
+.btn.line{background:#fff;border:1.5px solid var(--walnut);color:var(--walnut);}
+.btn.li{background:#06C755;color:#06260f;}
+/* 結果 */
+.res{background:#fff;padding:36px 0 40px;margin-top:0;scroll-margin-top:60px;border-top:1px solid var(--line);}
+.res:focus{outline:none;}
+.res h2+p{margin-top:8px;color:#5a4a3a;}
+.res h3.sub{margin:28px 0 0;font-size:19px;}
+.acts{display:grid;grid-template-columns:1fr auto;gap:10px;margin-top:20px;}
+.tip{font-size:14px;color:var(--soft);margin-top:8px;}
+.card{border-top:1px solid var(--line);padding:18px 0;margin-top:14px;}
+.card+.card{margin-top:0;}
+.card h4{font-size:18px;line-height:1.5;color:var(--walnut);}
+.card h4 em{font-style:normal;font-size:14px;font-weight:700;color:#fff;background:var(--warn);border-radius:6px;padding:2px 8px;margin-right:8px;white-space:nowrap;}
+.card h4 em.u{background:var(--ask);}
+.card p{font-size:16px;color:#5a4a3a;margin-top:4px;}
+.ask{margin-top:10px;background:var(--cream);border-radius:10px;padding:12px 14px;display:flex;gap:12px;align-items:center;}
+.ask q{quotes:none;flex:1;font-size:16px;line-height:1.65;}
+.ask button{flex:none;min-width:64px;min-height:44px;border:1.5px solid var(--walnut);background:#fff;color:var(--walnut);border-radius:22px;font-size:15px;font-weight:700;cursor:pointer;padding:0 12px;}
+.manual{width:100%;min-height:140px;margin-top:12px;padding:12px;border:1.5px solid var(--gold);border-radius:10px;font-size:16px;line-height:1.6;}
+.cta{border-top:1px solid var(--line);margin-top:30px;padding-top:24px;}
+.cta .two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px;}
+.f.add{margin-top:12px;}.f.add input{font-size:16px;}
+.btn.all{width:100%;margin-top:10px;}
+.rest{border-top:1px solid var(--line);}.rest summary{min-height:52px;padding:14px 0;font-size:18px;font-weight:700;color:var(--walnut);cursor:pointer;}.rest .card:first-of-type{margin-top:0;}
+/* 待辦 */
+.todo{list-style:none;}
+.todo li{position:relative;padding:16px 0 16px 48px;border-top:1px solid var(--line);}
+.todo li>b{display:block;font-size:18px;line-height:1.5;color:var(--walnut);}
+.todo li>i{position:absolute;left:0;top:16px;width:32px;height:32px;border-radius:50%;background:var(--walnut);color:#fff;font-style:normal;font-weight:700;font-size:16px;display:flex;align-items:center;justify-content:center;}
+.todo p{font-size:16px;color:#5a4a3a;margin-top:2px;}
+.todo p.w{color:var(--soft);}
+/* 尺寸 */
+.gate{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin-top:12px;}
+.gate>p{font-size:15px;line-height:1.7;color:var(--soft);margin-top:4px;}
+.fs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px;}
+.f{display:block;font-size:15px;line-height:1.5;color:#5a4a3a;}
+.f input{width:100%;height:50px;border:1.5px solid #cdbb98;border-radius:10px;padding:0 10px;font-size:18px;background:#fff;margin-top:4px;}
+.f input.err{border-color:var(--warn);}
+.f small{display:block;font-size:14px;color:var(--soft);}
+.fix{margin-top:10px;font-size:15px;line-height:1.7;color:var(--warn);}
+.fix button{margin:6px 8px 0 0;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--warn);background:#fff;color:var(--warn);font-weight:700;font-size:15px;cursor:pointer;}
+.pre{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;}
+.pre button{min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid #cdbb98;background:#fff;font-size:15px;cursor:pointer;}
+.ck{display:flex;align-items:center;gap:10px;min-height:44px;margin-top:8px;font-size:16px;cursor:pointer;}
+.ck input{width:22px;height:22px;accent-color:var(--walnut);flex:none;}
+.g{display:grid;grid-template-columns:84px 1fr;gap:16px;border-top:1px solid var(--line);padding:18px 0;align-items:start;}
+.g svg{width:84px;height:auto;display:block;}
+.g h4{font-size:18px;line-height:1.5;color:var(--walnut);}
+.g .st{display:inline-block;font-size:15px;font-weight:700;border-radius:6px;padding:1px 9px;color:#fff;background:var(--soft);margin-left:8px;}
+.g .st.ok{background:var(--good);}.g .st.tight,.g .st.maybe,.g .st.look{background:var(--ask);}.g .st.no{background:var(--warn);}
+.g p{font-size:16px;color:#5a4a3a;margin-top:4px;}
+.gs{margin-top:16px;}
+/* 常見問題、頁尾 */
+.faq{padding-block:44px 52px;}
+.faq div.a{border-top:1px solid var(--line);padding:16px 0;}
+.faq h3+p{font-size:16px;color:#5a4a3a;margin-top:4px;}
+.faq h2{margin-bottom:14px;}
+.more{padding-block:0 48px;}
+.more a{display:block;padding:14px 0;border-top:1px solid var(--line);font-weight:700;text-decoration:none;}
+.more a small{display:block;font-weight:400;font-size:15px;color:var(--soft);}
+.ft{background:var(--walnut);color:#d8c8ae;padding:34px 5vw 28px;font-size:15px;line-height:1.95;text-align:center;}
+.ft a{color:#e8dcc6;}
+.ft b{color:#fff;font-size:20px;font-family:"Noto Serif TC",serif;}
+.pl{display:none;}
+[hidden]{display:none!important;}
+@media(min-width:900px){.go{margin-inline:0;border:1px solid #dccda9;border-radius:14px 14px 0 0;padding-inline:20px;}.opts.col{grid-auto-flow:column;}.opts.col span{justify-content:center;text-align:center;}}
+@media(max-width:380px){.opts span{font-size:15px;}.ask{flex-direction:column;align-items:stretch;}.cta .two{grid-template-columns:1fr;}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+@media print{
+  body{background:#fff;font-size:12pt;}
+  .nav,.top,.work,.faq,.more,.ft,.acts,.tip,.all,.cta,.ask button,.manual{display:none!important;}
+  .res{padding:0;border:0;}.pl{display:block;font-size:10pt;color:#555;margin-bottom:8pt;}
+  .card,.todo li,.g{break-inside:avoid;}
+  .ask{background:none;border:1px solid #ccc;}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+}
+
+.lead3{padding-bottom:56px;}
+.big{display:block;background:var(--walnut);color:#f0e6d5;border-radius:16px;padding:28px 22px 26px;text-decoration:none;}
+.big h2{color:#fff;font-size:clamp(25px,6.4vw,36px);}.big p{margin-top:10px;font-size:17px;}.big .btn{margin-top:20px;max-width:320px;}
+.sm{display:block;text-decoration:none;color:var(--ink);padding:26px 4px;border-bottom:1px solid #dccda9;}
+.sm p{color:#5a4a3a;margin-top:6px;font-size:16px;}.sm b{display:inline-block;margin-top:10px;color:var(--walnut);border-bottom:2px solid var(--gold);}
+</style></head>
+<body>
+<header class="nav"><a class="logo" href="../" aria-label="好厝安居首頁"><svg viewBox="-8 -4 300 152" aria-hidden="true"><path d="M0 134 L181 7 L283 89 L283 139 L150 139 L150 128" fill="none" stroke="#8a6a3a" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg><b>好厝安居</b></a><a class="all" href="../">回首頁</a></header>
+<main><div class="wrap top"><h1><span>給房東的</span><span>免費小工具</span></h1><p>都是我們自己遇過的事，做成打開就能用的。</p><p class="priv">不用留姓名電話。你填的只在這支手機裡算，不會傳給我們，也不會存起來。</p></div>
+<div class="wrap lead3"><a class="big" href="quote-check.html"><h2><span>收到裝修報價單，</span><span>先對這幾項</span></h2><p>一項一項勾，看少寫了什麼。少的那幾項，都有一句話可以直接複製去問廠商。</p><span class="btn">開始對報價單</span></a>
+<a class="sm" href="moveout.html"><h2><span>房客搬走了，</span><span>先做哪一件</span></h2><p>選一下屋況，排出先後順序，每一步都寫為什麼。</p><b>排順序</b></a>
+<a class="sm" href="furniture.html"><h2><span>這件家具，</span><span>搬得進去嗎</span></h2><p>填大門、電梯、房門的尺寸，下訂前先知道哪一關會卡。</p><b>填尺寸</b></a></div></main>
+<footer class="ft"><b>好厝安居</b><br>老屋翻新 · 退租整理 · 清潔服務<br><a href="../">首頁</a>　<a href="../tuizu.html">退租整理</a>　<a href="../gongqu.html">公區清潔</a>　<a href="../bi-ai.html">壁癌處理</a>　<a href="../privacy.html">隱私權政策</a><br>© 2026 好厝安居 HaoCuo　德光國際有限公司</footer>
+</body></html>

@@ -3,14 +3,29 @@
 > 好厝安居服務台北市與新北市的房東，做三件事：老屋翻新、退租整理、清潔服務。工種分項報價，不收丈量費。
 
 ## 服務項目
-- 老屋翻新：水電、泥作、木作、油漆、壁癌處理；工種分項報價、不收丈量費。
+- 老屋翻新（也有人叫老宅更新、老宅翻新）：室內翻新，水電、泥作、木作、油漆、壁癌處理；不是都市更新；工種分項報價、不收丈量費。
 - 退租整理：清空、清運、修繕、打掃，整理到可以再出租。
 - 清潔服務：公區清潔、定期打掃、空屋與退租清潔、垃圾代收。
 
 ## 主題專頁
-- 退租整理：https://kevin-need11.github.io/haojing-site/tuizu.html （房客搬走後的點交拍照、清空清運、修繕補漆、打掃；可以只做其中一段；LINE 傳照片估價；服務台北市、新北市）。
-- 壁癌整治：https://kevin-need11.github.io/haojing-site/bi-ai.html （牆壁反潮、發霉、油漆剝落、擦掉又長回來的處理方式；好厝做法＝先找出反潮源頭再做防潮與長效防護，不是刷一層油漆蓋過去；服務雙北，LINE 拍照即可初步估價）。
+- 退租整理：https://kevin-need11.github.io/haojing-site/tuizu.html （房客搬走後的清空清運、修繕補漆、打掃，做完拍照；可以只做其中一段；LINE 傳照片估價；服務台北市、新北市）。
+- 壁癌處理：https://kevin-need11.github.io/haojing-site/bi-ai.html （牆壁反潮、發霉、油漆剝落、擦掉又長回來的處理方式；好厝做法＝先找出反潮源頭再做防潮與長效防護，不是刷一層油漆蓋過去；服務雙北，LINE 拍照即可初步估價）。
 - 房東公區清潔：https://kevin-need11.github.io/haojing-site/gongqu.html （雙北分租套房、出租公寓的公共區域定期打掃，範圍含廚房、廁所、客廳走道、陽台；可加垃圾代收，固定路線在中和、永和、板橋、大安；完工拍照留紀錄；LINE 傳照片估價）。
+
+## 給房東的說明
+- 代管業者介紹：房東想找人代管，好厝安居可以介紹有租賃住宅服務業登記的代管業者。委託管理契約由房東直接跟業者簽，之後的收租和管理照契約由業者做，好厝安居不經手，也不是契約的一方。包租業者好厝安居不介紹，房東可以自己到內政部不動產服務業資訊系統查：https://resim.moi.gov.tw/Home/RentIndex 。
+- 包租代管的差別、簽約前要看的事：https://kevin-need11.github.io/haojing-site/baozu-daiguan.html （好厝安居怎麼介紹代管業者、包租和代管的差別、怎麼查業者有沒有登記、簽約前要問的九題、交出去之前房子先整理什麼；依全國法規資料庫和內政部資料，查詢日期 2026-12-27）。
+
+## 免費小工具（不用留資料，打開就能用）
+- 裝修報價單檢查：https://kevin-need11.github.io/haojing-site/tools/quote-check.html （收到裝修或裝潢報價單，19 項逐一對有沒有寫，列出少了什麼，每一項附一句可以直接問廠商的話）。
+- 房客退租後先做哪一件：https://kevin-need11.github.io/haojing-site/tools/moveout.html （選房型和屋況，排出退租後的待辦順序和理由）。
+- 家具搬不搬得進去：https://kevin-need11.github.io/haojing-site/tools/furniture.html （填家具、大門、電梯、房門、擺放位置的尺寸，看哪一關會卡；結果只供下訂前參考，下訂前要再量一次）。
+
+## 短影片
+- 三間空屋的浴室，打掃前和打掃後（現場照片，17 秒）：https://kevin-need11.github.io/haojing-site/videos.html#bathroom
+- 三個陽台，清完才看到地磚的顏色（現場照片，20 秒）：https://kevin-need11.github.io/haojing-site/videos.html#balcony
+- 退租點交，七項照順序走一次（AI 示意畫面，25 秒）：https://kevin-need11.github.io/haojing-site/videos.html#moveout
+- 一張平面圖，怎麼變成一個家（動畫示意，8 秒）：https://kevin-need11.github.io/haojing-site/videos.html#floorplan
 
 ## 服務地區
 - 台北市全區、新北市全區。
