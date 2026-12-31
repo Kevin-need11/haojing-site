@@ -15,9 +15,10 @@
 ## 給房東的說明
 - 代管業者介紹：房東想找人代管，好厝安居可以介紹有租賃住宅服務業登記的代管業者。委託管理契約由房東直接跟業者簽，之後的收租和管理照契約由業者做，好厝安居不經手，也不是契約的一方。包租業者好厝安居不介紹，房東可以自己到內政部不動產服務業資訊系統查：https://resim.moi.gov.tw/Home/RentIndex 。
 - 包租代管的差別、簽約前要看的事：https://kevin-need11.github.io/haojing-site/baozu-daiguan.html （好厝安居怎麼介紹代管業者、包租和代管的差別、怎麼查業者有沒有登記、簽約前要問的九題、交出去之前房子先整理什麼；依全國法規資料庫和內政部資料，查詢日期 2026-12-27）。
+- 老屋翻新補助（老宅延壽），出租的房子怎麼看：https://kevin-need11.github.io/haojing-site/butie.html （台北市、新北市的收件狀況、出租的房子適不適用、補哪些和上限、找誰問；依補助辦法和市府公告，查詢日期 2026-12-31；好厝安居不代辦補助申請）。
 
 ## 免費小工具（不用留資料，打開就能用）
-- 裝修報價單檢查：https://kevin-need11.github.io/haojing-site/tools/quote-check.html （收到裝修或裝潢報價單，19 項逐一對有沒有寫，列出少了什麼，每一項附一句可以直接問廠商的話）。
+- 裝潢報價單檢查：https://kevin-need11.github.io/haojing-site/tools/quote-check.html （收到裝潢或裝修報價單，19 項逐一對有沒有寫，列出少了什麼，每一項附一句可以直接問廠商的話）。
 - 房客退租後先做哪一件：https://kevin-need11.github.io/haojing-site/tools/moveout.html （選房型和屋況，排出退租後的待辦順序和理由）。
 - 家具搬不搬得進去：https://kevin-need11.github.io/haojing-site/tools/furniture.html （填家具、大門、電梯、房門、擺放位置的尺寸，看哪一關會卡；結果只供下訂前參考，下訂前要再量一次）。
 
